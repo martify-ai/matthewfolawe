@@ -1,0 +1,30 @@
+---
+layout: base.njk
+title: My Thinking — All Articles
+description: Essays and reflections from Matthew Folawe Ogunnaike on discipleship, leadership, innovation, and purpose.
+permalink: /articles/index.html
+---
+<section class="articles-hero">
+  <div class="wrap">
+    <span class="eyebrow">My Thinking</span>
+    <h1>All Articles</h1>
+    <p>Essays and reflections on discipleship, leadership, innovation, and purpose — updated regularly.</p>
+  </div>
+</section>
+
+<div class="article-list">
+  {% set articles = collections.article | reverse %}
+  {% if articles.length %}
+    {% for article in articles %}
+      <a href="{{ article.url }}" class="article-row">
+        <span class="cat">{{ article.data.category }}</span>
+        <h3>{{ article.data.title }}</h3>
+        <p>{{ article.data.excerpt or (article.templateContent | excerpt(140)) }}</p>
+      </a>
+    {% endfor %}
+  {% else %}
+    <div class="empty-state">
+      <p>New articles are on the way. Check back soon.</p>
+    </div>
+  {% endif %}
+</div>

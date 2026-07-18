@@ -1,0 +1,16 @@
+{
+  "name": "matthew-folawe-website",
+  "version": "1.0.0",
+  "description": "Matthew Folawe Ogunnaike's website — Eleventy + Decap CMS",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  }
+}

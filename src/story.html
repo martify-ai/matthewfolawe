@@ -1,0 +1,505 @@
+---
+permalink: /story.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<title>The Story — Matthew Folawe Ogunnaike</title>
+<meta name="description" content="A disciple of Jesus Christ, Team Lead of Youth Revival Labour, and a lifelong labourer committed to raising Kingdom Labourers through discipleship.">
+<meta property="og:title" content="The Story — Matthew Folawe Ogunnaike">
+<meta property="og:description" content="A disciple of Jesus Christ, Team Lead of Youth Revival Labour, and a lifelong labourer committed to raising Kingdom Labourers through discipleship.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Story — Matthew Folawe Ogunnaike">
+<meta name="twitter:description" content="A disciple of Jesus Christ, Team Lead of Youth Revival Labour, and a lifelong labourer committed to raising Kingdom Labourers through discipleship.">
+<meta name="twitter:image" content="assets/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root{
+    --navy:#0F172A;
+    --navy-soft:#1E293B;
+    --white:#FFFFFF;
+    --slate:#334155;
+    --slate-secondary:#64748B;
+    --slate-disabled:#94A3B8;
+    --teal:#0F766E;
+    --teal-hover:#115E59;
+    --teal-soft:#E6F2F1;
+    --paper:#F8FAFC;
+    --line:#E2E8F0;
+    --divider:#CBD5E1;
+    --footer-bg:#020617;
+    --success:#16A34A;
+    --warning:#F59E0B;
+    --error:#DC2626;
+    --info:#2563EB;
+    --glow-teal:#14B8A6;
+    --light-cyan:#67E8F9;
+    --max:1180px;
+    --heading: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+  body{font-family:var(--body); color:var(--navy); background:var(--white); line-height:1.7; -webkit-font-smoothing:antialiased;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 32px;}
+  h1,h2,h3,h4{font-family:var(--heading); font-weight:600; letter-spacing:-0.01em; line-height:1.18;}
+  .eyebrow{font-size:13px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); margin-bottom:16px; display:inline-block;}
+  .lede{font-size:18.5px; color:var(--slate); max-width:640px; line-height:1.75;}
+
+  .btn{display:inline-flex; align-items:center; gap:8px; font-weight:600; font-size:15px; padding:14px 26px; border-radius:8px; transition:.2s; cursor:pointer; border:1.5px solid transparent;}
+  .btn-primary{background:var(--navy); color:var(--white);}
+  .btn-primary:hover{background:var(--navy-soft); transform:translateY(-1px);}
+  .btn-primary.on-dark{background:var(--white); color:var(--navy);}
+  .btn-secondary{background:transparent; border-color:var(--navy); color:var(--navy);}
+  .btn-secondary:hover{background:var(--paper);}
+  .btn-secondary.on-dark{border-color:rgba(255,255,255,.5); color:var(--white);}
+  .btn-secondary.on-dark:hover{background:rgba(255,255,255,.08); border-color:var(--white);}
+  .btn-accent{background:var(--teal); color:var(--white);}
+  .btn-accent:hover{background:var(--teal-hover); transform:translateY(-1px);}
+  .btn-ghost{color:var(--teal); font-weight:600; font-size:15px;}
+  .btn-ghost .arrow{transition:transform .2s;}
+  .btn-ghost:hover .arrow{transform:translateX(4px);}
+
+  header{position:sticky; top:0; z-index:100; background:rgba(255,255,255,.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
+  .navbar{display:flex; align-items:center; justify-content:space-between; padding:18px 32px; max-width:var(--max); margin:0 auto;}
+  .brand{font-family:var(--heading); font-weight:700; font-size:18px; display:flex; align-items:center; gap:10px;}
+  .brand .mark{width:22px; height:22px; flex-shrink:0;}
+  .nav-links{display:flex; gap:34px; align-items:center;}
+  .nav-links a{font-size:14.5px; font-weight:500; color:var(--slate); transition:color .15s;}
+  .nav-links a.active,.nav-links a:hover{color:var(--navy);}
+  .nav-cta{display:flex; gap:12px; align-items:center;}
+  .nav-cta .btn{padding:10px 20px; font-size:14px;}
+  .menu-btn{display:none; background:none; border:none; cursor:pointer; padding:8px;}
+  .menu-btn span{display:block; width:22px; height:2px; background:var(--navy); margin:5px 0;}
+
+  section{padding:110px 0;}
+  .section-head{max-width:680px; margin-bottom:52px;}
+  .section-head h2{font-size:34px;}
+  .center{text-align:center; margin-left:auto; margin-right:auto;}
+
+  /* Hero */
+  .story-hero{background:var(--paper); padding:88px 0 96px;}
+  .story-hero .wrap{display:grid; grid-template-columns:1fr .9fr; gap:64px; align-items:center;}
+  .story-hero h1{font-size:46px; margin-bottom:18px;}
+  .story-hero .lede{font-size:19px;}
+  .story-portrait{aspect-ratio:4/5; border-radius:14px; background:linear-gradient(160deg,#eef1f5,#e4e8ee); border:1px solid var(--line); display:flex; align-items:center; justify-content:center;}
+  .story-portrait svg{width:38%; opacity:.35;}
+
+  /* My Journey */
+  .journey .wrap{max-width:760px;}
+  .journey blockquote{
+    font-family:var(--heading); font-size:22px; font-weight:500; color:var(--navy);
+    border-left:3px solid var(--teal); padding-left:24px; margin:28px 0 32px; line-height:1.5;
+  }
+  .journey p{color:var(--slate); font-size:17px; margin-bottom:18px;}
+  .tag-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px;}
+  .tag{font-size:13px; padding:8px 14px; border:1px solid var(--line); border-radius:999px; color:var(--slate);}
+
+  /* The Burden */
+  .burden{background:var(--navy); color:var(--white);}
+  .burden .wrap{max-width:760px;}
+  .burden .eyebrow{color:#5EEAD4;}
+  .burden h2{color:var(--white); font-size:34px; margin-bottom:24px;}
+  .burden p{color:rgba(255,255,255,.72); font-size:17px; margin-bottom:16px;}
+  .burden blockquote{
+    font-family:var(--heading); font-size:21px; font-weight:500; color:var(--white);
+    border-left:3px solid #5EEAD4; padding-left:24px; margin-top:32px; line-height:1.5;
+  }
+
+  /* Convictions */
+  .conv-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .conv-card{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:28px 24px;}
+  .conv-card .n{font-family:var(--heading); color:var(--teal); font-size:13px; font-weight:600; margin-bottom:14px;}
+  .conv-card h4{font-size:18px; margin-bottom:6px;}
+  .conv-card p{color:var(--slate); font-size:14.5px;}
+
+  /* What I'm building */
+  .building{background:var(--paper);}
+  .build-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+  .build-card{background:var(--white); border:1px solid var(--line); border-radius:12px; padding:24px 22px;}
+  .build-card h4{font-size:15px; margin-bottom:8px; line-height:1.35;}
+  .build-card a{font-size:12.5px; color:var(--teal); font-weight:600;}
+
+  /* Philosophy */
+  .philosophy{text-align:center;}
+  .philosophy .section-head{margin-left:auto; margin-right:auto;}
+  .phil-list{max-width:640px; margin:0 auto;}
+  .phil-list li{
+    font-family:var(--heading); font-size:24px; font-weight:500; color:var(--navy);
+    padding:20px 0; border-bottom:1px solid var(--line);
+  }
+  .phil-list li:last-child{border-bottom:none; color:var(--teal);}
+
+  /* Timeline */
+  .timeline{background:var(--navy); color:var(--white);}
+  .timeline .eyebrow{color:#5EEAD4;}
+  .timeline h2{color:var(--white);}
+  .tl-list{max-width:640px; position:relative; padding-left:28px;}
+  .tl-list::before{content:''; position:absolute; left:5px; top:6px; bottom:6px; width:1px; background:rgba(255,255,255,.15);}
+  .tl-item{position:relative; padding-bottom:32px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{content:''; position:absolute; left:-28px; top:5px; width:11px; height:11px; border-radius:50%; background:#5EEAD4;}
+  .tl-item p{color:rgba(255,255,255,.82); font-size:16.5px;}
+
+  /* FAQ */
+  .faq-list{max-width:760px;}
+  .faq-item{border-bottom:1px solid var(--line); padding:22px 0;}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; cursor:pointer; font-family:var(--heading); font-weight:600; font-size:17px;}
+  .faq-q .plus{color:var(--teal); font-size:20px; transition:.2s; flex-shrink:0; margin-left:16px;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{color:var(--slate); font-size:15.5px; padding-top:14px; max-width:640px;}
+
+  /* Personal life */
+  .personal{background:var(--paper);}
+  .personal-grid{display:flex; flex-wrap:wrap; gap:14px;}
+  .personal-item{background:var(--white); border:1px solid var(--line); border-radius:999px; padding:12px 22px; font-size:14.5px; font-weight:500; color:var(--slate);}
+
+  /* Invitation */
+  .invitation{background:var(--teal); color:var(--white); text-align:center;}
+  .invitation h2{color:var(--white); font-size:34px; max-width:600px; margin:0 auto 16px;}
+  .invitation p{color:rgba(255,255,255,.85); max-width:520px; margin:0 auto 32px;}
+  .invitation .ctas{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
+  .invitation .btn-secondary.on-dark{border-color:rgba(255,255,255,.6);}
+
+  footer{background:var(--footer-bg); color:rgba(255,255,255,.6); padding:56px 0 32px;}
+  .foot-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;}
+  .foot-brand{font-family:var(--heading); font-weight:600; color:var(--white); font-size:15px;}
+  .foot-role{font-size:13px; margin-top:4px;}
+  .foot-links{display:flex; gap:26px; flex-wrap:wrap;}
+  .foot-links a:hover{color:var(--white);}
+  .foot-bottom{margin-top:32px; padding-top:24px; border-top:1px solid rgba(255,255,255,.1); font-size:12.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:none;}
+
+  @media (max-width:980px){
+    .story-hero .wrap{grid-template-columns:1fr; gap:40px;}
+    .story-portrait{max-width:340px;}
+    .conv-grid{grid-template-columns:repeat(2,1fr);}
+    .build-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:720px){
+    .nav-links{display:none;} .menu-btn{display:block;} .nav-cta .btn-secondary{display:none;}
+    .story-hero h1{font-size:34px;} section{padding:70px 0;} .section-head h2{font-size:26px;}
+    .conv-grid{grid-template-columns:1fr;} .build-grid{grid-template-columns:1fr;}
+    .phil-list li{font-size:19px;} .wrap{padding:0 22px;}
+  }
+
+  /* Dropdown nav */
+  .nav-dropdown{position:relative;}
+  .dropdown-toggle{
+    background:none; border:none; font-family:inherit; font-size:13.5px; font-weight:500;
+    color:var(--slate); cursor:pointer; display:flex; align-items:center; gap:4px; padding:0; transition:color .15s;
+  }
+  .dropdown-toggle:hover, .dropdown-toggle.active{color:var(--navy);}
+  .dd-chev{font-size:11px; transition:transform .2s;}
+  .nav-dropdown:hover .dd-chev, .nav-dropdown.open .dd-chev{transform:rotate(180deg);}
+  .dropdown-menu{
+    position:absolute; top:calc(100% + 16px); left:50%; transform:translateX(-50%) translateY(6px);
+    background:var(--white); border:1px solid var(--line); border-radius:10px; padding:8px; min-width:190px;
+    box-shadow:0 16px 36px -16px rgba(15,23,42,.22); opacity:0; visibility:hidden; transition:.15s; z-index:60;
+  }
+  .nav-dropdown:hover .dropdown-menu, .nav-dropdown.open .dropdown-menu{
+    opacity:1; visibility:visible; transform:translateX(-50%) translateY(0);
+  }
+  .dropdown-menu a{display:block; padding:9px 12px; border-radius:6px; font-size:13.5px; color:var(--slate);}
+  .dropdown-menu a:hover, .dropdown-menu a.active{background:var(--paper); color:var(--navy);}
+  @media (max-width:720px){
+    .nav-dropdown{width:100%;}
+    .dropdown-toggle{width:100%; justify-content:space-between; padding:6px 0; font-size:14.5px;}
+    .dropdown-menu{
+      position:static; opacity:1; visibility:visible; transform:none; box-shadow:none; border:none;
+      padding:4px 0 4px 14px; display:none; min-width:0;
+    }
+    .nav-dropdown.open .dropdown-menu{display:block;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <a href="index.html" class="brand">
+      <svg class="mark" viewBox="0 0 22 22" fill="none"><path d="M11 1 L11 21 M4 6 L18 6 M4 16 L18 16" stroke="#0F766E" stroke-width="1.6"/></svg>
+      Matthew Folawe
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="start.html">Start Here</a>
+      <div class="nav-dropdown">
+        <button class="dropdown-toggle active" type="button">About<span class="dd-chev">⌄</span></button>
+        <div class="dropdown-menu">
+          <a href="story.html" class="active">The Story</a>
+          <a href="vision.html">The Vision</a>
+          <a href="ecosystem.html">What I'm Building</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <button class="dropdown-toggle" type="button">Content<span class="dd-chev">⌄</span></button>
+        <div class="dropdown-menu">
+          <a href="thinking.html">My Thinking</a>
+          <a href="teachings.html">Teachings</a>
+        </div>
+      </div>
+      <a href="speaking.html">Speaking</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-secondary">Contact</a>
+      <a href="start.html" class="btn btn-primary">Join</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="story-hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">The Story</span>
+      <h1>Hi, I'm Matthew Folawe Ogunnaike.</h1>
+      <p class="lede">A disciple of Jesus Christ, Team Lead of Youth Revival Labour, and a lifelong labourer committed to raising Kingdom Labourers through discipleship — and to building practical solutions and products that solve real problems in society, in our communities, across nations, and on the global stage.</p>
+    </div>
+    <div class="story-portrait">
+      <img src="assets/matthew-portrait.png" alt="Matthew Folawe Ogunnaike" style="width:100%; height:100%; object-fit:cover; border-radius:14px;">
+    </div>
+  </div>
+</section>
+
+<!-- MY JOURNEY -->
+<section class="journey">
+  <div class="wrap reveal">
+    <span class="eyebrow">My Journey</span>
+    <h2>Not an organization. A response to a call.</h2>
+    <blockquote>My journey has never been about building an organization or becoming known. It has always been about responding to God's call. As a young man, the Lord transformed my life and began to place a burden in my heart for teenagers and young people. That burden continues to shape everything I do today.</blockquote>
+    <p>Long before Youth Revival Labour had a name, it had a beginning — a moment where God met me and quietly rearranged what I thought my life was for. What followed wasn't a plan I designed; it was a series of ordinary, unglamorous steps of obedience: learning to walk with God, learning a trade, reading everything I could find, and staying present with young people through seasons that tested my faith as much as theirs.</p>
+    <p>Everything since — the discipleship training, the Labs, the writing, the speaking — has grown out of that same root. That root has grown two branches: raising Kingdom Labourers through discipleship, and building practical solutions and products that solve real problems — in our communities, across nations, and on a global stage. I'm still the same person who was found, still learning, still labouring.</p>
+    <div class="tag-row">
+      <span class="tag">Salvation</span>
+      <span class="tag">Walking With God</span>
+      <span class="tag">Learning Technology</span>
+      <span class="tag">Learning Tailoring</span>
+      <span class="tag">Reading Books</span>
+      <span class="tag">Growing Through Hardship</span>
+      <span class="tag">Discovering My Calling</span>
+    </div>
+  </div>
+</section>
+
+<!-- THE BURDEN -->
+<section class="burden">
+  <div class="wrap reveal">
+    <span class="eyebrow">Why I Labour</span>
+    <h2>Why I Labour</h2>
+    <p>Young people carry more potential than most systems know what to do with — and I've watched too much of it go unformed, unmentored, and eventually wasted. That's not a statistic to me; it's names and faces.</p>
+    <p>I care about discipleship because it's the one thing that reaches the root, not just the behaviour. I care about the Church because she's meant to be the place where this formation happens, and too often isn't. I care about Nigeria, and about society more broadly, because I believe transformed people are the only lasting way either one changes.</p>
+    <blockquote>Every good work begins with a burden. Mine is to see young people come alive in Christ and become Kingdom Labourers who transform society.</blockquote>
+  </div>
+</section>
+
+<!-- CONVICTIONS -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">My Convictions</span>
+      <h2>What I Hold To</h2>
+    </div>
+    <div class="conv-grid reveal">
+      <div class="conv-card"><div class="n">01</div><h4>Christ</h4><p>Christ is the center.</p></div>
+      <div class="conv-card"><div class="n">02</div><h4>Discipleship</h4><p>God's method.</p></div>
+      <div class="conv-card"><div class="n">03</div><h4>Kingdom Labourers</h4><p>God's people.</p></div>
+      <div class="conv-card"><div class="n">04</div><h4>Excellence</h4><p>Our standard.</p></div>
+      <div class="conv-card"><div class="n">05</div><h4>Transformation</h4><p>Our assignment.</p></div>
+      <div class="conv-card"><div class="n">06</div><h4>Service</h4><p>Our posture.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I'M BUILDING -->
+<section class="building">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The Work God Has Entrusted to Me</span>
+      <h2>What I'm Building</h2>
+    </div>
+    <div class="build-grid reveal">
+      <div class="build-card"><h4>Youth Revival Labour</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>YRL Discipleship Lab</h4><a href="ecosystem.html#tydt">Learn More →</a></div>
+      <div class="build-card"><h4>Innovation Lab</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>Leadership Lab</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>Media Lab</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>Business Lab</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>Academic Excellence Lab</h4><a href="#">Learn More →</a></div>
+      <div class="build-card"><h4>Future Initiatives</h4><a href="#">Learn More →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philosophy">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <span class="eyebrow">What I Believe</span>
+      <h2>My Philosophy</h2>
+    </div>
+    <ul class="phil-list">
+      <li>Christ is the source.</li>
+      <li>Discipleship is God's method.</li>
+      <li>Kingdom Labourers are the outcome.</li>
+      <li>Every sphere of society is the mission field.</li>
+      <li>Transforming society is the assignment.</li>
+      <li>The glory of God is the purpose.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline">
+  <div class="wrap reveal">
+    <span class="eyebrow">The Calling, Not the Résumé</span>
+    <h2>Timeline</h2>
+    <div style="height:24px;"></div>
+    <ul class="tl-list">
+      <li class="tl-item"><p>Gave my life to Christ.</p></li>
+      <li class="tl-item"><p>Began walking with God.</p></li>
+      <li class="tl-item"><p>Received the burden for youth.</p></li>
+      <li class="tl-item"><p>Began discipleship.</p></li>
+      <li class="tl-item"><p>Started TYDT.</p></li>
+      <li class="tl-item"><p>Founded Youth Revival Labour.</p></li>
+      <li class="tl-item"><p>Launched Innovation Lab.</p></li>
+      <li class="tl-item"><p>Future milestones, still being written.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>Common Questions</h2>
+    </div>
+    <div class="faq-list reveal" id="faqList">
+      <div class="faq-item"><div class="faq-q">Why Youth Revival Labour? <span class="plus">+</span></div><div class="faq-a"><p>Because young people are being formed by something — the question is only whether it's discipleship or default. Youth Revival Labour exists to make sure it's the former.</p></div></div>
+      <div class="faq-item"><div class="faq-q">What is a Kingdom Labourer? <span class="plus">+</span></div><div class="faq-a"><p>Someone whose life has been transformed by Christ and who now labours faithfully — in whatever sphere God has placed them — to represent Him and serve others.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why discipleship? <span class="plus">+</span></div><div class="faq-a"><p>Because information changes what people know; discipleship changes who people are. We're after the second one.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why technology? <span class="plus">+</span></div><div class="faq-a"><p>Technology is one of the most influential spheres of our generation. Kingdom Labourers need to be equipped to shape it, not just consume it.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why AI? <span class="plus">+</span></div><div class="faq-a"><p>AI is being built right now, by someone, with some set of values. We want Kingdom Labourers in that room.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why leadership? <span class="plus">+</span></div><div class="faq-a"><p>Every sphere needs leaders of character — not just competence. We form character first.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why media? <span class="plus">+</span></div><div class="faq-a"><p>Media shapes what a generation believes is normal. We want truth communicated with excellence, not left to whoever shouts loudest.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Why entrepreneurship? <span class="plus">+</span></div><div class="faq-a"><p>Business, done faithfully, creates value, provides jobs, and gives Kingdom Labourers a platform to serve at scale.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Are you starting a church? <span class="plus">+</span></div><div class="faq-a"><p>No. Youth Revival Labour exists to strengthen discipleship — including discipleship happening inside local churches — not to replace the local church.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Can anyone join? <span class="plus">+</span></div><div class="faq-a"><p>Yes. Wherever you are in your journey with Christ, there's a place to begin.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PERSONAL LIFE -->
+<section class="personal">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <span class="eyebrow">Personal Life</span>
+      <h2>Outside the Work</h2>
+    </div>
+    <div class="personal-grid">
+      <span class="personal-item">Books</span>
+      <span class="personal-item">Learning</span>
+      <span class="personal-item">Prayer</span>
+      <span class="personal-item">Technology</span>
+      <span class="personal-item">Teaching</span>
+      <span class="personal-item">Family</span>
+    </div>
+  </div>
+</section>
+
+<!-- INVITATION -->
+<section class="invitation">
+  <div class="wrap">
+    <span class="eyebrow" style="color:rgba(255,255,255,.85);">Invitation</span>
+    <h2>Let's Build Together</h2>
+    <p>Whether you're looking for discipleship, partnership, speaking, or collaboration, I'd love to connect with you.</p>
+    <div class="ctas">
+      <a href="ecosystem.html" class="btn btn-primary on-dark">Partner</a>
+      <a href="speaking.html" class="btn btn-secondary on-dark">Invite Matthew</a>
+      <a href="contact.html" class="btn btn-secondary on-dark">Contact</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Matthew Folawe Ogunnaike</div>
+        <div class="foot-role">Team Lead, Youth Revival Labour</div>
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Home</a>
+        <a href="story.html">The Story</a>
+        <a href="vision.html">The Vision</a>
+        <a href="thinking.html">My Thinking</a>
+        <a href="ecosystem.html">What I'm Building</a>
+        <a href="teachings.html">Teachings</a>
+        <a href="speaking.html">Speaking</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+      </div>
+      <div class="foot-links">
+        <a href="https://wa.me/2347015347742?text=Hi%20Matthew%21%20I%20found%20your%20website%20and%20would%20love%20to%20learn%20more%20about%20Youth%20Revival%20Labour." target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Matthew Folawe Ogunnaike. All rights reserved.</span>
+      <span>Raising Kingdom Labourers Through Discipleship.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.querySelector('.nav-links');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.style.display === 'flex';
+    navLinks.style.display = open ? 'none' : 'flex';
+    navLinks.style.cssText += open ? '' : 'position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 32px;border-bottom:1px solid #E2E5EA;gap:18px;';
+  });
+
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o => { o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null; });
+      if (!isOpen) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

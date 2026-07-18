@@ -1,0 +1,38 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Netlify Identity + Git Gateway handles login for you — no separate server needed.
+# This is what makes the whole setup free: Netlify's free tier covers Identity,
+# Git Gateway, hosting, and builds for a site at this traffic level.
+
+media_folder: "src/assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "articles"
+    label: "Articles"
+    label_singular: "Article"
+    folder: "src/articles"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "yaml-frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "Discipleship"
+          - "Leadership"
+          - "Innovation & AI"
+          - "Purpose & Calling"
+          - "Society"
+          - "Personal Reflections"
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - label: "Excerpt"
+        name: "excerpt"
+        widget: "text"
+        hint: "1-2 sentences. Shown on the article list page and when the link is shared."
+      - { label: "Body", name: "body", widget: "markdown" }
