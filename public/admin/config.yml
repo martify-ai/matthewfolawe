@@ -1,10 +1,14 @@
 backend:
   name: git-gateway
+  repo: martify-ai/matthewfolawe
   branch: main
+  identity_url: https://auth.decapbridge.com/sites/YOUR-SITE-ID   # paste your real Site ID here once DecapBridge shows it
+  gateway_url: https://gateway.decapbridge.com
 
-# Netlify Identity + Git Gateway handles login for you — no separate server needed.
-# This is what makes the whole setup free: Netlify's free tier covers Identity,
-# Git Gateway, hosting, and builds for a site at this traffic level.
+# DecapBridge handles login for you (Netlify's old Identity/Git Gateway service
+# was deprecated, so this replaced it). DecapBridge is free for a site at this
+# traffic level — see decapbridge.com for their current free tier limits.
+# Only YOUR-SITE-ID above still needs replacing — everything else is filled in.
 
 media_folder: "src/assets/uploads"
 public_folder: "/assets/uploads"

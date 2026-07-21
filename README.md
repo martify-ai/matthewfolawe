@@ -1,5 +1,9 @@
 # Matthew Folawe Ogunnaike — Website + Article Dashboard
 
+wLTaMTATVhTPSg8
+
+
+
 This project has two parts:
 1. **The website itself** — all your existing pages (Home, Story, Vision, etc.) untouched.
 2. **A free article dashboard** — go to `/admin` on your live site, log in, and add new
@@ -12,49 +16,65 @@ charging you later — this is the actual free tier of these tools, not a limite
 
 ## One-time setup (about 15 minutes)
 
-Everything lives on one platform: **Netlify** hosts your real site *and* powers the
-`/admin` dashboard. No second platform, nothing to keep in sync.
+Netlify hosts your real site. A free service called **DecapBridge** powers the login
+for `/admin` — Netlify's old built-in option for this (Identity + Git Gateway) was
+deprecated, so DecapBridge is the current standard replacement, purpose-built for
+exactly this.
 
 ### Step 1 — Put this project on GitHub
 1. Create a free account at [github.com](https://github.com) if you don't have one.
-2. Create a new repository (e.g. `matthew-folawe-website`) — or reuse the one you
-   already have.
+2. Create a new repository — or reuse the one you already have.
 3. Upload this entire project folder to that repository, replacing what's there.
-   (Easiest way if you're not familiar with git: on your repository page, click
-   **"Add file" → "Upload files"** and drag this whole folder in.)
 
 ### Step 2 — Connect it to Netlify
-1. Create a free account at [netlify.com](https://netlify.com) — sign up with your GitHub
-   account, it's faster.
+1. Create a free account at [netlify.com](https://netlify.com) — sign up with GitHub.
 2. Click **"Add new site" → "Import an existing project"**.
-3. Choose your GitHub repository.
-4. Netlify auto-detects the build settings from `netlify.toml` (already included:
-   build command `npm run build`, publish folder `_site`). Click **Deploy**.
-5. Your site goes live at an address like `https://your-site-name.netlify.app`. Connect
-   your real domain any time under **Site configuration → Domain management** — free to
-   do, and once connected, `/admin` lives at `yourdomain.com/admin` too.
+3. Choose your GitHub repository. Netlify auto-detects the build settings from
+   `netlify.toml`. Click **Deploy**.
+4. Your site goes live at an address like `https://your-site-name.netlify.app`.
 
-### Step 3 — Turn on the dashboard (Identity + Git Gateway)
-This is what makes `/admin` work — it's what lets you log in and write articles.
-1. In your Netlify site dashboard, go to **Site configuration → Identity**.
-2. Click **Enable Identity**.
-3. Under **Registration**, set it to **Invite only** (so random people can't sign up).
-4. Under **Services**, click **Enable Git Gateway**.
-5. Go to the **Identity** tab at the top and click **Invite users**. Invite your own
-   email.
-6. Check your email, click the invite link, and set a password.
+### Step 3 — Create a free DecapBridge account
+1. Go to [decapbridge.com](https://decapbridge.com) and sign up (free tier).
+2. Click **"Create site"**, choose **"Classic"** (simple password login).
+3. Link it to your GitHub repository.
+4. You'll need a GitHub access token here — see Step 4 below, then come back and
+   paste it in.
+5. DecapBridge shows you three values: your repo name, a Site ID, and the gateway
+   URL. You'll use these in Step 5.
 
-### Step 4 — Log in and try it
-1. Go to `https://your-site-name.netlify.app/admin` (or `yourdomain.com/admin` once
-   your domain is connected).
-2. Log in with the email/password you just set.
-3. Click **New Article**, fill in the title, category, date, a short excerpt, and write
-   the article. Click **Publish**.
-4. Netlify rebuilds your site automatically (takes about 30–60 seconds), and your new
-   article is live at `/articles/your-article-title/`.
+### Step 4 — Create a GitHub access token
+1. On GitHub: profile picture (top right) → **Settings** → scroll down to
+   **Developer settings** → **Personal access tokens** → **Tokens (classic)**.
+2. **Generate new token (classic)**. Name it "DecapBridge", set an expiration.
+3. Check the **`repo`** permission box. Generate, then copy the token immediately
+   (GitHub only shows it once).
+4. Paste it into DecapBridge where it asks for your GitHub token.
 
-That's it — from here on, adding an article is just: log in, click New Article, write,
-publish. No code, no developer needed.
+### Step 5 — Update `public/admin/config.yml`
+Open this file and replace the three placeholder lines at the top with the real
+values from your DecapBridge dashboard:
+```yaml
+backend:
+  name: git-gateway
+  repo: your-username/your-repo-name
+  branch: main
+  identity_url: https://auth.decapbridge.com/sites/your-site-id
+  gateway_url: https://gateway.decapbridge.com
+```
+Commit and push this change to GitHub. Netlify rebuilds your site automatically.
+
+### Step 6 — Invite yourself and log in
+1. In your DecapBridge dashboard, on your site's page, find **"Manage collaborators"**.
+2. Invite your own email address.
+3. Check your email, follow the link, set a password.
+4. Go to `https://your-site-name.netlify.app/admin` and log in.
+
+### Step 7 — Try it
+Click **New Article**, fill in the fields, click **Publish**. Netlify rebuilds
+automatically (about a minute), and your new article is live at
+`/articles/your-article-title/`.
+
+From here on: log into `/admin`, write, publish. No code, no developer needed.
 
 ---
 
